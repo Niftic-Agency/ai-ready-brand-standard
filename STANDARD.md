@@ -1,6 +1,6 @@
 # The AI-Ready Brand Standard
 
-**Version 1.2 · October 2026 · Published by [Niftic](https://www.niftic.com)**
+**Version 1.2. October 2026. Published by [Niftic](https://www.niftic.com)**
 
 A definition of what it means for a brand to be ready for AI, and a method for measuring it.
 
@@ -114,18 +114,18 @@ These twelve dimensions make up the core of brand guidelines. For each one, "Pre
 
 | # | Dimension | Present | Followable |
 |---|---|---|---|
-| 1 | **Identity and strategy** | Belief, promise and audiences included | · The promise and the belief, written in language someone can use.<br>· Audiences ranked.<br>· A rule for which wins when two rules conflict.<br>· Positioning clear enough to rule something out: an enemy, a "we are not." |
-| 2 | **Brand signals** | Attributes listed | · Each attribute tied to a visible choice. "Rigorous" becomes "structured, grid-based layout."<br>· No attribute left without one. The feeling language stays, because people read the system too. |
-| 3 | **Voice and tone** | Tone described | · Tone rules that each pass both tests.<br>· A don't beside a rule only where it names a failure the rule alone does not rule out.<br>· Banned words.<br>· A before-and-after rewrite.<br>· Rules for when the voice gets louder or quieter.<br>· Philosophy is welcome, but it never carries a rule on its own. |
-| 4 | **Editorial style** | Style notes included | · Casing, dashes, numbers, punctuation, links and attribution, each decided. The tool should not make a new choice every time. |
-| 5 | **Logo** | Files uploaded | · Which variant to use, and when.<br>· Where it sits.<br>· Clear space and minimum size as numbers.<br>· What backgrounds it can sit on.<br>· What never to do with it. |
-| 6 | **Color** | Palette with hex values | · A role for each color.<br>· Distribution percentages.<br>· Allowed pairings.<br>· Contrast floors.<br>· What each color never does. |
-| 7 | **Typography** | Font families named | · Weights matched to the licensed files.<br>· A role for each tier.<br>· A size scale from display to body: absolute for digital, and as ratios, so the hierarchy holds in any medium.<br>· Casing and tracking decided. |
-| 8 | **Photography and imagery** | Examples uploaded | · Treatment written as checkable rules: processing, subjects, what never appears.<br>· The examples described as well as shown. |
-| 9 | **Layout and composition** | Grid mentioned | · Anchor rules.<br>· Spacing steps and column limits as numbers.<br>· A stated minimum for whitespace. |
-| 10 | **Brand in context** | Example images included | · Notes on real work written as rules, not labels. "Content starts top left. The logo aligns with the first text baseline," not "logo."<br>· At least one medium shown from start to finish. |
-| 11 | **Actions and interactive** | Buttons shown | · Exact treatment for each medium.<br>· What can change and what cannot. |
-| 12 | **Anti-patterns** | Scattered don'ts | · Each don't sits beside the rule it protects, inside its own dimension, and names a failure the rule alone does not rule out.<br>· Graded on the don'ts at the source, not on a separate list. A system with no don'ts anywhere leaves AI free to improvise. |
+| 1 | **Identity and strategy** | Belief, promise and audiences included | <ul><li>The promise and the belief, written in language someone can use.</li><li>Audiences ranked.</li><li>A rule for which wins when two rules conflict.</li><li>Positioning clear enough to rule something out: an enemy, a "we are not."</li></ul> |
+| 2 | **Brand signals** | Attributes listed | <ul><li>Each attribute tied to a visible choice. "Rigorous" becomes "structured, grid-based layout."</li><li>No attribute left without one. The feeling language stays, because people read the system too.</li></ul> |
+| 3 | **Voice and tone** | Tone described | <ul><li>Tone rules that each pass both tests.</li><li>A don't beside a rule only where it names a failure the rule alone does not rule out.</li><li>Banned words.</li><li>A before-and-after rewrite.</li><li>Rules for when the voice gets louder or quieter.</li><li>Philosophy is welcome, but it never carries a rule on its own.</li></ul> |
+| 4 | **Editorial style** | Style notes included | <ul><li>Casing, dashes, numbers, punctuation, links and attribution, each decided. The tool should not make a new choice every time.</li></ul> |
+| 5 | **Logo** | Files uploaded | <ul><li>Which variant to use, and when.</li><li>Where it sits.</li><li>Clear space and minimum size as numbers.</li><li>What backgrounds it can sit on.</li><li>What never to do with it.</li></ul> |
+| 6 | **Color** | Palette with hex values | <ul><li>A role for each color.</li><li>Distribution percentages.</li><li>Allowed pairings.</li><li>Contrast floors.</li><li>What each color never does.</li></ul> |
+| 7 | **Typography** | Font families named | <ul><li>Weights matched to the licensed files.</li><li>A role for each tier.</li><li>A size scale from display to body: absolute for digital, and as ratios, so the hierarchy holds in any medium.</li><li>Casing and tracking decided.</li></ul> |
+| 8 | **Photography and imagery** | Examples uploaded | <ul><li>Treatment written as checkable rules: processing, subjects, what never appears.</li><li>The examples described as well as shown.</li></ul> |
+| 9 | **Layout and composition** | Grid mentioned | <ul><li>Anchor rules.</li><li>Spacing steps and column limits as numbers.</li><li>A stated minimum for whitespace.</li></ul> |
+| 10 | **Brand in context** | Example images included | <ul><li>Notes on real work written as rules, not labels. "Content starts top left. The logo aligns with the first text baseline," not "logo."</li><li>At least one medium shown from start to finish.</li></ul> |
+| 11 | **Actions and interactive** | Buttons shown | <ul><li>Exact treatment for each medium.</li><li>What can change and what cannot.</li></ul> |
+| 12 | **Anti-patterns** | Scattered don'ts | <ul><li>Each don't sits beside the rule it protects, inside its own dimension, and names a failure the rule alone does not rule out.</li><li>Graded on the don'ts at the source, not on a separate list. A system with no don'ts anywhere leaves AI free to improvise.</li></ul> |
 
 ---
 
@@ -137,7 +137,7 @@ These twelve dimensions make up the core of brand guidelines. For each one, "Pre
 
 Score each of the twelve dimensions from 0 to 4. Each point represents one quarter of the scale:
 
-**0 = 0% · 1 = 25% · 2 = 50% · 3 = 75% · 4 = 100%**
+**0 = 0% / 1 = 25% / 2 = 50% / 3 = 75% / 4 = 100%**
 
 The first goal is to get every core dimension to Level 3. Then reach Level 4 where real examples matter, especially brand in context and at least voice or layout.
 
@@ -153,9 +153,9 @@ Voice can drift in almost every line of copy, and a person still has to judge it
 
 | Weight | Dimensions |
 |---|---|
-| 15% each | Voice and tone · Color · Layout and composition · Brand in context |
-| 10% each | Identity and strategy · Typography |
-| 5% each | Brand signals · Logo · Photography and imagery · Actions and interactive |
+| 15% each | Voice and tone / Color / Layout and composition / Brand in context |
+| 10% each | Identity and strategy / Typography |
+| 5% each | Brand signals / Logo / Photography and imagery / Actions and interactive |
 
 Multiply each dimension's score by its weight, then add the ten results.
 
