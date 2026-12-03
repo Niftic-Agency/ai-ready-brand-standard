@@ -4,6 +4,14 @@ All notable changes to The AI-Ready Brand Standard are recorded here.
 
 The version stamp in `STANDARD.md` and on the web version always match. Revisions land in this repository first.
 
+## v1.2.1, December 2026
+
+This update changes formatting only. The content and the "Version 1.2" stamp do not change.
+
+- The Followable column uses real lists, not middle-dot separators.
+- The scoring scale and the weighting table use slash separators.
+- The version stamp uses full stops, not middle dots.
+
 ## v1.2, October 2026
 
 - The guessing test applies to a whole dimension as well as to each rule. A Governed dimension gives a default or a stop for the cases its rules do not cover; the Level 3 definition and the two worked examples show it.
